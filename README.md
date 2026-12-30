@@ -116,9 +116,8 @@ The Excel dashboard includes:
 
 ## Dashboard Screenshot
 
-[![Excel Dashboard Overview](screenshots/excel_dashboard_overview.png)
-](https://github.com/SaifulIslamDS/data-analytics-portfolio/blob/main/project-01-excel-dashboard/docs/excel_dashboard_overview%2001.png)
-## Files Included
+[[![Excel Dashboard Overview](screenshots/excel_dashboard_overview.png)
+](https://github.com/KavitaK-Analyst/Retail-Sales-and-Profitability-Dashboard-Using-Excel/blob/main/Docs/excel_dashboard_overview%2001.png)## Files Included
 
 | File / Folder   | Description                    |
 | --------------- | ------------------------------ |

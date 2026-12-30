@@ -116,8 +116,8 @@ The Excel dashboard includes:
 
 ## Dashboard Screenshot
 
-![Excel Dashboard Overview](screenshots/excel_dashboard_overview.png)
-
+[![Excel Dashboard Overview](screenshots/excel_dashboard_overview.png)
+](https://github.com/SaifulIslamDS/data-analytics-portfolio/blob/main/project-01-excel-dashboard/docs/excel_dashboard_overview%2001.png)
 ## Files Included
 
 | File / Folder   | Description                    |
@@ -125,7 +125,6 @@ The Excel dashboard includes:
 | `data/raw/`     | Raw Superstore dataset         |
 | `cleaned-data/` | Cleaned Excel dataset          |
 | `dashboard/`    | Final Excel dashboard workbook |
-| `screenshots/`  | Dashboard screenshots          |
 | `docs/`         | Case study documentation       |
 | `README.md`     | Project documentation          |
 
